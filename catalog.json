@@ -1,0 +1,40 @@
+{
+  "version": "0.1.0",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "families": [
+    {
+      "id": "project-brief",
+      "kind": "documents",
+      "formats": [
+        "docx",
+        "dotx",
+        "odt",
+        "ott"
+      ]
+    },
+    {
+      "id": "monthly-budget",
+      "kind": "spreadsheets",
+      "formats": [
+        "xlsx",
+        "xltx",
+        "ods",
+        "ots"
+      ]
+    },
+    {
+      "id": "project-kickoff",
+      "kind": "presentations",
+      "formats": [
+        "pptx",
+        "potx",
+        "odp",
+        "otp"
+      ]
+    }
+  ],
+  "applicationAcceptance": "NOT_RUN"
+}
