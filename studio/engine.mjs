@@ -37,6 +37,9 @@ function engine(catalog,seeds,formats) {
      if(item.id==="kpi-target")s=s.replace(/<table:table-row>(?:(?!<table:table-row>).)*?<\/table:table-row>(?=<\/table:table>)/,'');
     }
    }}
+   if(item.kind==="presentations"&&name==="content.xml"&&(ext==="odp"||ext==="otp")){
+    s=s.replace("</office:automatic-styles>",'<style:style style:name="ODFrame" style:family="graphic"><style:graphic-properties draw:fill="none" draw:stroke="none"/></style:style></office:automatic-styles>').replaceAll("<draw:frame ","<draw:frame draw:style-name=\"ODFrame\" ");
+   }
    palettes.ocean.forEach((v,i)=>{s=s.split(v).join(palettes[theme][i])});entries[name]=s}
   return {name:id+"-"+lang+"-"+theme+"."+ext,bytes:zip(entries)}
  }
