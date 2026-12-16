@@ -45,6 +45,6 @@ function engine(catalog,seeds,formats) {
  }
  function select(q="",kind="all",lang="de"){const term=q.trim().toLocaleLowerCase();return catalog.filter(x=>(kind==="all"||x.kind===kind)&&[x.id,x.title.de,x.title.en,...x.fields.flatMap(f=>[f.de,f.en])].some(v=>v.toLocaleLowerCase().includes(term)))}
  function bundle(ids,lang,theme,platform="all"){const entries={};if(!ids.length)throw Error("empty selection");for(const id of [...new Set(ids)]){const item=catalog.find(x=>x.id===id);if(!item)throw Error("unknown id");const fs=formats[item.kind].filter((_,i)=>platform==="all"||platform==="office"&&i<2||platform==="google"&&i===0||platform==="odf"&&i>=2);if(!fs.length)throw Error("platform");for(const ext of fs){const f=generate(id,ext,lang,theme);entries[f.name]=f.bytes}}return zip(entries)}
- return {generate,select,bundle,unzip,str,formats,palettes}
+ return {generate,select,bundle,unzip,str,formats,palettes,zip}
 }
-export const {generate,select,bundle,unzip,str,palettes}=engine(catalog,seeds,formats);
+export const {generate,select,bundle,unzip,str,palettes,zip}=engine(catalog,seeds,formats);
