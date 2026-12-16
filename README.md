@@ -42,3 +42,5 @@ python3 tools/test-browser.py # requires local Playwright + Chromium
 python3 tools/convert_pdf.py document.docx pdf-output
 ```
 PDF: print the live HTML preview from Studio, or explicitly invoke a local LibreOffice installation for Office rendering. No remote conversion. The editor uses 100 distinct algorithmic geometry profiles, not 100 hand-designed layouts. French content is limited to project brief, monthly budget and project kickoff. Favorite IDs are stored locally; edited content is session-only. [Evidence](docs/wave-03.md)
+
+Direct PDF template export: choose PDF herunterladen in the editor or run `node tools/export-pdf.mjs pdf-templates de forest` for all 100 German families. The dependency-free PDF generator produces static, non-fillable PDFs from the editable model; it is separate from the browser print view and native Office rendering. Standard PDF Helvetica fonts support German, English and common French Latin-1 characters; unsupported characters are replaced with ?. `node tools/test-pdf.mjs` validates the PDF structure and cross-reference offsets.

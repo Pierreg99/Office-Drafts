@@ -11,3 +11,4 @@ jobs:
       - run: python3 tools/verify.py
       - run: node tools/test-studio.mjs
       - run: node tools/test-editor.mjs
+      - run: node tools/test-pdf.mjs
