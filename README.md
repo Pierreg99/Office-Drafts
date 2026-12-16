@@ -1,10 +1,10 @@
-# Office-Drafts OMEGA ULTRA
+# Office-Drafts OMEGA ULTRA — Wave 03
 
 ![Office Drafts](assets/banner.svg)
 
-**100 individual template families · 40 documents · 35 spreadsheets · 25 presentations**
+**100 template families · 100 parameterized layout profiles · 5 color systems · DE/EN + FR pilot**
 
-[![Studio](assets/studio-cta.svg)](studio/) [![Katalog](assets/catalog-cta.svg)](studio/catalog.json)
+[![Studio](assets/editor-cta.svg)](studio/) [![Katalog](assets/catalog-cta.svg)](studio/catalog.json)
 
 ## Studio starten / Launch locally
 
@@ -13,7 +13,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 # Open http://127.0.0.1:8000/studio/
 ```
 
-Search, category filters, German/English content, Ocean/Plum color variants, platform filtering, content previews, direct file and ZIP downloads. No external API or hosted deployment. The 100 families use three shared layout engines with individual headings, fields and applicable formulas; they are not 100 independently designed layouts.
+Search, visual thumbnails, category filters, German/English content (French pilot: 3 families), Ocean/Plum/Forest/Ink/Ember palettes, persistent local favorites, editable titles/fields/values, calculated spreadsheet previews, platform filtering, print/PDF preview, direct edited Office file and ZIP downloads. No external API or hosted deployment. The 100 families use three shared layout engines with individual headings, fields and applicable formulas; they are not 100 independently designed layouts.
 
 | Platform | Documents | Tables | Slides |
 |---|---|---|---|
@@ -34,3 +34,11 @@ Export generates 400 files and three category ZIPs per language/design selection
 [Masterclass DE/EN](docs/masterclass.md) · [Wave 02 evidence](docs/wave-02.md) · [Compatibility](docs/compatibility.md)
 
 **Acceptance:** structural generation and formula checks are not Office rendering, formula execution, schema validation, or native template instantiation. Verify in target applications before production use.
+
+## Wave 03 editor and PDF
+```sh
+node tools/test-editor.mjs
+python3 tools/test-browser.py # requires local Playwright + Chromium
+python3 tools/convert_pdf.py document.docx pdf-output
+```
+PDF: print the live HTML preview from Studio, or explicitly invoke a local LibreOffice installation for Office rendering. No remote conversion. The editor uses 100 distinct algorithmic geometry profiles, not 100 hand-designed layouts. French content is limited to project brief, monthly budget and project kickoff. Favorite IDs are stored locally; edited content is session-only. [Evidence](docs/wave-03.md)

@@ -14,3 +14,8 @@ Start the local HTTP server from the repository root, open /studio/, filter by f
 
 ## Engineering
 Use node tools/export.mjs dist de ocean to export all 400 files and three category ZIPs. Run node tools/test-studio.mjs and python3 tools/verify.py. Document application/version, import, rendering, recalculation, edit/save/reopen and template creation independently. Do not equate archive tests with application acceptance.
+
+## Wave 03 / Editor
+DE: Öffne eine Galeriekarte, markiere Favoriten, bearbeite Titel/Felder/Inhalte, gib Zahlen in Tabellen ein und kontrolliere Ergebnis und Summen. Lade die bearbeitete Datei oder ZIP herunter. PDF/Drucken zeigt die Browser-Druckansicht; die LibreOffice-Konvertierung läuft optional lokal über tools/convert_pdf.py. Favoriten bleiben im Browser gespeichert, Inhalte nicht über Neuladen hinweg. Französisch ist auf drei Familien beschränkt.
+
+EN: Use the gallery to edit title, labels and values. Spreadsheet values are calculated locally and written into Office cells while preserving formulas. Download edited files or bundles. Print the HTML preview to PDF, or use the optional local LibreOffice converter for office-rendered PDFs. Favorites persist in local storage, edits only in the session. French is a three-family pilot. Native application acceptance remains separate.
