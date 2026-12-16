@@ -14,6 +14,7 @@ function checks(base,ed){
   if(x.kind==="documents")assert(xml.includes("Test &lt;0&gt;"),"edited document "+x.id);
   if(x.kind==="presentations")assert(xml.includes("Test &lt;0&gt;"),"edited slide "+x.id);
   if(x.kind==="spreadsheets"){const c=ed.calculate(x.id,[[7,2],[8,3],[9,4],[10,5]]).data[0][2];assert(ext.startsWith("xl")?xml.includes("<v>"+c+"</v>"):xml.includes('office:value="'+c+'"'),"cached result "+x.id)}
+  if(x.kind==="spreadsheets"){const r=ed.calculate(x.id,[[7,2],[8,3],[9,4],[10,5]]);if(r.totals){const s=ext.startsWith("xl")?str(p["xl/worksheets/sheet1.xml"]):str(p["content.xml"]);const total=r.totals[2];if(ext.startsWith("xl"))assert(new RegExp('<c r="D8"[^>]*><f>[^<]+</f><v>'+total+'</v>').test(s),"cached XLSX total");else assert(new RegExp('office:value="'+total+'" table:formula="of:=SUM\\(\\[\\.D2:\\.D5\\]\\)"').test(s),"cached ODF total "+x.id)}}
   packages++;
  }
  if(ed.languages(x.id).includes("fr"))for(const ext of formats[x.kind]){const m=ed.model(x.id,"fr","forest"),f=ed.renderFile(x.id,ext,"fr","forest"),xml=Object.entries(unzip(f.bytes)).filter(([n])=>n.endsWith(".xml")).map(([,v])=>str(v)).join(" ");for(const field of m.fields)assert(xml.includes(field),"French "+x.id);localized++}

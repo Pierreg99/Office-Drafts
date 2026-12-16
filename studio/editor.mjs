@@ -50,7 +50,7 @@ function makeEditor(base){
    if(name==="word/document.xml"){
     s=s.replace(/w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134"/,`w:pgMar w:top="${L.margin}" w:right="${L.margin}" w:bottom="${L.margin}" w:left="${L.margin}"`);
     s=s.replaceAll('w:after="180"',`w:after="${L.spacing}"`).replaceAll('w:val="44"',`w:val="${L.heading}"`);
-    if(L.alignment==="center")s=s.replace("<w:pPr>","<w:pPr><w:jc w:val=\"center\"/>");
+    if(L.alignment==="center")s=s.replace("</w:pPr>","<w:jc w:val=\"center\"/></w:pPr>");
    }
    if(name==="styles.xml"&&item.kind==="documents"){
     const margin=(L.margin/567).toFixed(3);
@@ -61,14 +61,14 @@ function makeEditor(base){
     if(L.alignment==="center")s=s.replace('<style:paragraph-properties ','<style:paragraph-properties fo:text-align="center" ');
    }
    if(name==="xl/worksheets/sheet1.xml"&&calc){
-    s=s.replace('width="32"',`width="${L.column}"`).replace('width="23"',`width="${L.numeric}"`);
+    s=s.replace('width="32"',`width="${L.column-6}"`).replace('width="23"',`width="${L.numeric-7}"`).replace("<dimension ","<sheetPr><pageSetUpPr fitToPage=\"1\"/></sheetPr><dimension ").replace("</worksheet>",'<pageMargins left="0.3" right="0.3" top="0.5" bottom="0.5" header="0.2" footer="0.2"/><pageSetup paperSize="9" orientation="landscape" fitToWidth="1" fitToHeight="1"/></worksheet>');
     for(let i=0;i<4;i++)for(let j=0;j<3;j++){const cell="BCD"[j]+(i+4);s=s.replace(new RegExp('(<c r="'+cell+'"[^>]*>.*?<v>)[^<]*(</v></c>)'),(_,a,b)=>a+calc.data[i][j]+b)}
     if(calc.totals)for(let j=0;j<3;j++)if(calc.totals[j]!==null){const cell="BCD"[j]+"8";s=s.replace(new RegExp('(<c r="'+cell+'"[^>]*>.*?<v>)[^<]*(</v></c>)'),(_,a,b)=>a+calc.totals[j]+b)}
    }
    if(name==="content.xml"&&calc){
-    s=s.replace('style:column-width="6.8cm"',`style:column-width="${(L.column*.21).toFixed(2)}cm"`).replace('style:column-width="4.3cm"',`style:column-width="${(L.numeric*.20).toFixed(2)}cm"`);
+    s=s.replace('style:column-width="6.8cm"',`style:column-width="${(L.column*.16).toFixed(2)}cm"`).replace('style:column-width="4.3cm"',`style:column-width="${(L.numeric*.14).toFixed(2)}cm"`).replace(/table:name="[^"]*"/,`table:name="${escape(title)}"`);
     let row=-1;
-    s=s.replace(/<table:table-row>.*?<\/table:table-row>/g,block=>{row++;const vals=row>=1&&row<=4?calc.data[row-1]:row===5?calc.totals:null;if(!vals)return block;let col=0;return block.replace(/<table:table-cell\b[^>]*(?:\/>|>.*?<\/table:table-cell>)/g,cell=>{const index=col++;if(index===0||vals[index-1]===null)return cell;return cell.replace(/office:value="[^"]*"/,`office:value="${vals[index-1]}"`).replace(/<text:p>[^<]*<\/text:p>/,`<text:p>${vals[index-1]}</text:p>`)})});
+    s=s.replace(/<table:table-row>.*?<\/table:table-row>/g,block=>{row++;const vals=row>=1&&row<=4?calc.data[row-1]:row===5?calc.totals:null;if(!vals)return block;let col=0;return block.replace(/<table:table-cell\b[^>]*?\/>|<table:table-cell\b[^>]*>.*?<\/table:table-cell>/g,cell=>{const index=col++;if(index===0||vals[index-1]===null)return cell;return cell.replace(/office:value="[^"]*"/,`office:value="${vals[index-1]}"`).replace(/<text:p>[^<]*<\/text:p>/,`<text:p>${vals[index-1]}</text:p>`)})});
    }
    if(/^ppt\/slides\/slide\d+\.xml$/.test(name)){
     let k=0;s=s.replace(/<a:off x="685800" y="\d+"\/>/g,()=>`<a:off x="${L.slideX}" y="${L.slideY+L.slideGap*k++}"/>`).replaceAll('sz="3400"',`sz="${L.heading*90}"`);
