@@ -23,7 +23,20 @@ function engine(catalog,seeds,formats) {
   if(item.kind==="spreadsheets"){m["MONATSBUDGET / MONTHLY BUDGET"]=title;m["Gesamt / Total"]=de?"Gesamt":"Total";sheetOld.forEach((v,i)=>m[v]=fields[i]);headOld.forEach((v,i)=>m[v]=item.headers[i][lang])}
   if(item.kind==="presentations"){Object.assign(m,{"Projektstart / Project kickoff":title,"[Projektname / Project name]":"["+fields[4]+"]","[Datum und Team / Date and team]":"["+fields[5]+"]","Ziel und Umfang / Goal and scope":fields[0]+" · "+fields[1],"[Zielbild / Target outcome]":"["+fields[0]+"]","[Abgrenzung / Boundaries]":"["+fields[1]+"]","Plan und Verantwortung / Plan and ownership":fields[2]+" · "+fields[3],"[Meilensteine / Milestones]":"["+fields[2]+"]","[Nächste Schritte / Next steps]":"["+fields[3]+"]"})}
   const keys=Object.keys(m).map(esc).sort((a,b)=>b.length-a.length),lookup=Object.fromEntries(Object.entries(m).map(([k,v])=>[esc(k),esc(v)]));const re=new RegExp(keys.map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|"),"g");
-  const entries={};for(const [name,value] of Object.entries(originals[ext])){if(!name.endsWith(".xml")){entries[name]=value;continue}let s=str(value).replace(re,v=>lookup[v]);if(item.kind==="spreadsheets"){const op={diff:"-",add:"+",mul:"*"}[item.op];s=s.replace(/B([4-7])-C\1/g,(_,r)=>"B"+r+op+"C"+r).replace(/\[\.B([2-5])\]-\[\.C\1\]/g,(_,r)=>"[.B"+r+"]"+op+"[.C"+r+"]");if(name==="content.xml")s=s.replace('table:name="Budget"','table:name="'+esc(title)+'"')}
+  const entries={};for(const [name,value] of Object.entries(originals[ext])){if(!name.endsWith(".xml")){entries[name]=value;continue}let s=str(value).replace(re,v=>lookup[v]);if(item.kind==="spreadsheets"){const op={diff:"-",add:"+",mul:"*"}[item.op];s=s.replace(/B([4-7])-C\1/g,(_,r)=>"B"+r+op+"C"+r).replace(/\[\.B([2-5])\]-\[\.C\1\]/g,(_,r)=>"[.B"+r+"]"+op+"[.C"+r+"]");if(name==="content.xml")s=s.replace('table:name="Budget"','table:name="'+esc(title)+'"');
+   // Multiplication inputs include unit prices/probabilities: do not sum them.
+   // KPI rows may use incomparable units: omit the entire aggregate row.
+   if(item.op==="mul"||item.id==="kpi-target"){
+    const columns=item.id==="kpi-target"?"BCD":"BC";
+    if(name==="xl/worksheets/sheet1.xml"){
+     for(const c of columns)s=s.replace(new RegExp('<c r="'+c+'8"[^>]*>.*?</c>'),'<c r="'+c+'8"/>');
+     if(item.id==="kpi-target")s=s.replace(/<row r="8">.*?<\/row>/,'');
+    }
+    if(name==="content.xml"){
+     for(const c of columns)s=s.replace(new RegExp('<table:table-cell[^>]*table:formula="of:=SUM\\(\\[\\.'+c+'2:\\.'+c+'5\\]\\)"[^>]*>.*?</table:table-cell>'),'<table:table-cell/>');
+     if(item.id==="kpi-target")s=s.replace(/<table:table-row>(?:(?!<table:table-row>).)*?<\/table:table-row>(?=<\/table:table>)/,'');
+    }
+   }}
    palettes.ocean.forEach((v,i)=>{s=s.split(v).join(palettes[theme][i])});entries[name]=s}
   return {name:id+"-"+lang+"-"+theme+"."+ext,bytes:zip(entries)}
  }
