@@ -3,7 +3,7 @@ import * as ed from '../studio/editor.mjs';
 function checks(base,ed){
  const assert=(v,m)=>{if(!v)throw Error(m)};
  const {catalog,formats,unzip,str}=base;let packages=0,localized=0;
- assert(Object.keys(ed.layouts).length===100,"layout count");
+ assert(Object.keys(ed.layouts).length===200,"layout count");
  const signatures=new Set();
  for(const x of catalog){const l=ed.layouts[x.id];const sig=x.kind==="documents"?[l.margin,l.spacing,l.heading,l.alignment]:x.kind==="spreadsheets"?[l.column,l.numeric]:[l.slideX,l.slideY,l.slideGap,l.heading];signatures.add(x.kind+JSON.stringify(sig));
  for(const ext of formats[x.kind])for(const theme of Object.keys(ed.colors)){
@@ -19,7 +19,7 @@ function checks(base,ed){
  }
  if(ed.languages(x.id).includes("fr"))for(const ext of formats[x.kind]){const m=ed.model(x.id,"fr","forest"),f=ed.renderFile(x.id,ext,"fr","forest"),xml=Object.entries(unzip(f.bytes)).filter(([n])=>n.endsWith(".xml")).map(([,v])=>str(v)).join(" ");for(const field of m.fields)assert(xml.includes(field),"French "+x.id);localized++}
  }
- assert(signatures.size===100,"distinct geometry");
+ assert(signatures.size===200,"distinct geometry");
  for(const [id,expected] of [["monthly-budget",5],["invoice-items",14],["expense-tracker",9]])assert(ed.calculate(id,[[7,2],[8,3],[9,4],[10,5]]).data[0][2]===expected,"math");
  assert(ed.calculate("invoice-items",[[7,2],[8,3],[9,4],[10,5]]).totals[0]===null,"unit sum");
  const map=new Map(),storage={getItem:k=>map.get(k),setItem:(k,v)=>map.set(k,v)};ed.favorites(storage).toggle("cv");assert(ed.favorites(storage).has("cv"),"persistence");ed.favorites(storage).toggle("cv");assert(!ed.favorites(storage).has("cv"),"unfavorite");

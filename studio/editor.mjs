@@ -9,7 +9,7 @@ function makeEditor(base){
  };
  const languages=id=>fr[id]?["de","en","fr"]:["de","en"];
  const itemById=id=>{const x=catalog.find(v=>v.id===id);if(!x)throw Error("unknown family");return x};
- const layouts=Object.fromEntries(catalog.map((x,i)=>[x.id,{id:x.id,kind:x.kind,alignment:i%3===0?"center":"left",margin:900+12*i,heading:34+2*(i%7),spacing:120+10*(i%9),column:28+(i%11),numeric:19+Math.floor(i/11),slideX:500000+6000*i,slideY:650000+8000*(i%13),slideGap:1550000+10000*(i%17)}]));
+ const layouts=Object.fromEntries(catalog.map((x,i)=>[x.id,{id:x.id,kind:x.kind,alignment:i%3===0?"center":"left",margin:i<100?900+12*i:1050+9*(i-100),heading:34+2*(i%7),spacing:120+10*(i%9),column:28+(i%11),numeric:19+Math.floor((i%100)/11)+(i>=100?0.25:0),slideX:i<100?500000+6000*i:450000+4500*(i-100),slideY:650000+8000*(i%13),slideGap:1550000+10000*(i%17)}]));
  const escape=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
  function model(id,lang="de",theme="ocean"){
   const item=itemById(id);if(!languages(id).includes(lang)||!Object.hasOwn(colors,theme))throw Error("unsupported language or design");
