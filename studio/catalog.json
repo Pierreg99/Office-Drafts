@@ -3783,5 +3783,3790 @@
         "en": "Learning"
       }
     ]
+  },
+  {
+    "id": "acceptance-record",
+    "kind": "documents",
+    "title": {
+      "de": "Abnahmeprotokoll",
+      "en": "Acceptance record"
+    },
+    "fields": [
+      {
+        "de": "Liefergegenstand",
+        "en": "Deliverable"
+      },
+      {
+        "de": "Kriterien",
+        "en": "Criteria"
+      },
+      {
+        "de": "Prüfer",
+        "en": "Reviewer"
+      },
+      {
+        "de": "Abweichungen",
+        "en": "Deviations"
+      },
+      {
+        "de": "Restarbeiten",
+        "en": "Remaining work"
+      },
+      {
+        "de": "Freigabe",
+        "en": "Sign-off"
+      }
+    ]
+  },
+  {
+    "id": "decision-log",
+    "kind": "documents",
+    "title": {
+      "de": "Entscheidungsprotokoll",
+      "en": "Decision log"
+    },
+    "fields": [
+      {
+        "de": "Frage",
+        "en": "Question"
+      },
+      {
+        "de": "Optionen",
+        "en": "Options"
+      },
+      {
+        "de": "Entscheidung",
+        "en": "Decision"
+      },
+      {
+        "de": "Begründung",
+        "en": "Rationale"
+      },
+      {
+        "de": "Verantwortung",
+        "en": "Owner"
+      },
+      {
+        "de": "Review",
+        "en": "Review"
+      }
+    ]
+  },
+  {
+    "id": "change-request",
+    "kind": "documents",
+    "title": {
+      "de": "Änderungsantrag",
+      "en": "Change request"
+    },
+    "fields": [
+      {
+        "de": "Antragsteller",
+        "en": "Requester"
+      },
+      {
+        "de": "Änderung",
+        "en": "Change"
+      },
+      {
+        "de": "Grund",
+        "en": "Reason"
+      },
+      {
+        "de": "Auswirkung",
+        "en": "Impact"
+      },
+      {
+        "de": "Aufwand",
+        "en": "Effort"
+      },
+      {
+        "de": "Freigabe",
+        "en": "Approval"
+      }
+    ]
+  },
+  {
+    "id": "service-request",
+    "kind": "documents",
+    "title": {
+      "de": "Serviceanfrage",
+      "en": "Service request"
+    },
+    "fields": [
+      {
+        "de": "Kontakt",
+        "en": "Contact"
+      },
+      {
+        "de": "Dienst",
+        "en": "Service"
+      },
+      {
+        "de": "Beschreibung",
+        "en": "Description"
+      },
+      {
+        "de": "Priorität",
+        "en": "Priority"
+      },
+      {
+        "de": "Termin",
+        "en": "Deadline"
+      },
+      {
+        "de": "Status",
+        "en": "Status"
+      }
+    ]
+  },
+  {
+    "id": "support-handover",
+    "kind": "documents",
+    "title": {
+      "de": "Supportübergabe",
+      "en": "Support handoff"
+    },
+    "fields": [
+      {
+        "de": "System",
+        "en": "System"
+      },
+      {
+        "de": "Kontaktpunkte",
+        "en": "Contacts"
+      },
+      {
+        "de": "Betrieb",
+        "en": "Operations"
+      },
+      {
+        "de": "Fehler",
+        "en": "Known issues"
+      },
+      {
+        "de": "Eskalation",
+        "en": "Escalation"
+      },
+      {
+        "de": "Dokumentation",
+        "en": "Documentation"
+      }
+    ]
+  },
+  {
+    "id": "vendor-review",
+    "kind": "documents",
+    "title": {
+      "de": "Lieferantenbewertung",
+      "en": "Vendor review"
+    },
+    "fields": [
+      {
+        "de": "Lieferant",
+        "en": "Vendor"
+      },
+      {
+        "de": "Qualität",
+        "en": "Quality"
+      },
+      {
+        "de": "Termintreue",
+        "en": "Delivery"
+      },
+      {
+        "de": "Kosten",
+        "en": "Cost"
+      },
+      {
+        "de": "Risiken",
+        "en": "Risks"
+      },
+      {
+        "de": "Empfehlung",
+        "en": "Recommendation"
+      }
+    ]
+  },
+  {
+    "id": "purchase-request",
+    "kind": "documents",
+    "title": {
+      "de": "Bestellanforderung",
+      "en": "Purchase request"
+    },
+    "fields": [
+      {
+        "de": "Bedarf",
+        "en": "Need"
+      },
+      {
+        "de": "Artikel",
+        "en": "Items"
+      },
+      {
+        "de": "Menge",
+        "en": "Quantity"
+      },
+      {
+        "de": "Kostenstelle",
+        "en": "Cost center"
+      },
+      {
+        "de": "Liefertermin",
+        "en": "Delivery date"
+      },
+      {
+        "de": "Genehmigung",
+        "en": "Approval"
+      }
+    ]
+  },
+  {
+    "id": "asset-register",
+    "kind": "documents",
+    "title": {
+      "de": "Anlagensteckbrief",
+      "en": "Asset record"
+    },
+    "fields": [
+      {
+        "de": "Inventarnummer",
+        "en": "Asset ID"
+      },
+      {
+        "de": "Standort",
+        "en": "Location"
+      },
+      {
+        "de": "Anschaffung",
+        "en": "Purchase"
+      },
+      {
+        "de": "Zustand",
+        "en": "Condition"
+      },
+      {
+        "de": "Wartung",
+        "en": "Maintenance"
+      },
+      {
+        "de": "Verantwortung",
+        "en": "Owner"
+      }
+    ]
+  },
+  {
+    "id": "maintenance-record",
+    "kind": "documents",
+    "title": {
+      "de": "Wartungsprotokoll",
+      "en": "Maintenance record"
+    },
+    "fields": [
+      {
+        "de": "Anlage",
+        "en": "Asset"
+      },
+      {
+        "de": "Prüfdatum",
+        "en": "Date"
+      },
+      {
+        "de": "Prüfschritte",
+        "en": "Checks"
+      },
+      {
+        "de": "Befund",
+        "en": "Findings"
+      },
+      {
+        "de": "Maßnahmen",
+        "en": "Actions"
+      },
+      {
+        "de": "Folgetermin",
+        "en": "Next date"
+      }
+    ]
+  },
+  {
+    "id": "quality-plan",
+    "kind": "documents",
+    "title": {
+      "de": "Qualitätsplan",
+      "en": "Quality plan"
+    },
+    "fields": [
+      {
+        "de": "Ziel",
+        "en": "Objective"
+      },
+      {
+        "de": "Normen",
+        "en": "Standards"
+      },
+      {
+        "de": "Prüfpunkte",
+        "en": "Checks"
+      },
+      {
+        "de": "Messverfahren",
+        "en": "Method"
+      },
+      {
+        "de": "Nachweise",
+        "en": "Evidence"
+      },
+      {
+        "de": "Verantwortung",
+        "en": "Owner"
+      }
+    ]
+  },
+  {
+    "id": "customer-feedback",
+    "kind": "documents",
+    "title": {
+      "de": "Kundenfeedback",
+      "en": "Customer feedback"
+    },
+    "fields": [
+      {
+        "de": "Produkt",
+        "en": "Product"
+      },
+      {
+        "de": "Anlass",
+        "en": "Context"
+      },
+      {
+        "de": "Bewertung",
+        "en": "Rating"
+      },
+      {
+        "de": "Stärken",
+        "en": "Strengths"
+      },
+      {
+        "de": "Verbesserungen",
+        "en": "Improvements"
+      },
+      {
+        "de": "Antwort",
+        "en": "Response"
+      }
+    ]
+  },
+  {
+    "id": "user-story",
+    "kind": "documents",
+    "title": {
+      "de": "User Story",
+      "en": "User story"
+    },
+    "fields": [
+      {
+        "de": "Rolle",
+        "en": "Role"
+      },
+      {
+        "de": "Bedürfnis",
+        "en": "Need"
+      },
+      {
+        "de": "Nutzen",
+        "en": "Benefit"
+      },
+      {
+        "de": "Akzeptanz",
+        "en": "Acceptance"
+      },
+      {
+        "de": "Abhängigkeiten",
+        "en": "Dependencies"
+      },
+      {
+        "de": "Priorität",
+        "en": "Priority"
+      }
+    ]
+  },
+  {
+    "id": "bug-report",
+    "kind": "documents",
+    "title": {
+      "de": "Fehlerbericht",
+      "en": "Bug report"
+    },
+    "fields": [
+      {
+        "de": "Version",
+        "en": "Version"
+      },
+      {
+        "de": "Umgebung",
+        "en": "Environment"
+      },
+      {
+        "de": "Reproduktion",
+        "en": "Reproduction"
+      },
+      {
+        "de": "Erwartung",
+        "en": "Expected"
+      },
+      {
+        "de": "Beobachtung",
+        "en": "Actual"
+      },
+      {
+        "de": "Nachweis",
+        "en": "Evidence"
+      }
+    ]
+  },
+  {
+    "id": "migration-plan",
+    "kind": "documents",
+    "title": {
+      "de": "Migrationsplan",
+      "en": "Migration plan"
+    },
+    "fields": [
+      {
+        "de": "Quellsystem",
+        "en": "Source"
+      },
+      {
+        "de": "Zielsystem",
+        "en": "Target"
+      },
+      {
+        "de": "Datenumfang",
+        "en": "Data scope"
+      },
+      {
+        "de": "Schritte",
+        "en": "Steps"
+      },
+      {
+        "de": "Rückfallplan",
+        "en": "Rollback"
+      },
+      {
+        "de": "Abnahme",
+        "en": "Acceptance"
+      }
+    ]
+  },
+  {
+    "id": "backup-plan",
+    "kind": "documents",
+    "title": {
+      "de": "Datensicherungsplan",
+      "en": "Backup plan"
+    },
+    "fields": [
+      {
+        "de": "Datenbestand",
+        "en": "Data"
+      },
+      {
+        "de": "Speicherziel",
+        "en": "Destination"
+      },
+      {
+        "de": "Intervall",
+        "en": "Frequency"
+      },
+      {
+        "de": "Aufbewahrung",
+        "en": "Retention"
+      },
+      {
+        "de": "Wiederherstellung",
+        "en": "Restore"
+      },
+      {
+        "de": "Test",
+        "en": "Test"
+      }
+    ]
+  },
+  {
+    "id": "privacy-review",
+    "kind": "documents",
+    "title": {
+      "de": "Datenschutzprüfung",
+      "en": "Privacy review"
+    },
+    "fields": [
+      {
+        "de": "Verarbeitung",
+        "en": "Processing"
+      },
+      {
+        "de": "Zweck",
+        "en": "Purpose"
+      },
+      {
+        "de": "Datenarten",
+        "en": "Data categories"
+      },
+      {
+        "de": "Zugriff",
+        "en": "Access"
+      },
+      {
+        "de": "Löschung",
+        "en": "Deletion"
+      },
+      {
+        "de": "Prüfbedarf",
+        "en": "Review"
+      }
+    ]
+  },
+  {
+    "id": "access-request",
+    "kind": "documents",
+    "title": {
+      "de": "Zugriffsantrag",
+      "en": "Access request"
+    },
+    "fields": [
+      {
+        "de": "Person",
+        "en": "Person"
+      },
+      {
+        "de": "Ressource",
+        "en": "Resource"
+      },
+      {
+        "de": "Rolle",
+        "en": "Role"
+      },
+      {
+        "de": "Begründung",
+        "en": "Reason"
+      },
+      {
+        "de": "Befristung",
+        "en": "Expiry"
+      },
+      {
+        "de": "Genehmigung",
+        "en": "Approval"
+      }
+    ]
+  },
+  {
+    "id": "training-record",
+    "kind": "documents",
+    "title": {
+      "de": "Schulungsnachweis",
+      "en": "Training record"
+    },
+    "fields": [
+      {
+        "de": "Teilnehmende",
+        "en": "Participants"
+      },
+      {
+        "de": "Thema",
+        "en": "Topic"
+      },
+      {
+        "de": "Datum",
+        "en": "Date"
+      },
+      {
+        "de": "Lernziele",
+        "en": "Objectives"
+      },
+      {
+        "de": "Nachweis",
+        "en": "Evidence"
+      },
+      {
+        "de": "Bestätigung",
+        "en": "Confirmation"
+      }
+    ]
+  },
+  {
+    "id": "interview-guide",
+    "kind": "documents",
+    "title": {
+      "de": "Interviewleitfaden",
+      "en": "Interview guide"
+    },
+    "fields": [
+      {
+        "de": "Rolle",
+        "en": "Role"
+      },
+      {
+        "de": "Einführung",
+        "en": "Introduction"
+      },
+      {
+        "de": "Fachfragen",
+        "en": "Technical questions"
+      },
+      {
+        "de": "Situationen",
+        "en": "Scenarios"
+      },
+      {
+        "de": "Bewertung",
+        "en": "Assessment"
+      },
+      {
+        "de": "Abschluss",
+        "en": "Closing"
+      }
+    ]
+  },
+  {
+    "id": "job-description",
+    "kind": "documents",
+    "title": {
+      "de": "Stellenbeschreibung",
+      "en": "Job description"
+    },
+    "fields": [
+      {
+        "de": "Position",
+        "en": "Position"
+      },
+      {
+        "de": "Aufgaben",
+        "en": "Responsibilities"
+      },
+      {
+        "de": "Anforderungen",
+        "en": "Requirements"
+      },
+      {
+        "de": "Bedingungen",
+        "en": "Conditions"
+      },
+      {
+        "de": "Team",
+        "en": "Team"
+      },
+      {
+        "de": "Bewerbungsweg",
+        "en": "Application"
+      }
+    ]
+  },
+  {
+    "id": "reference-letter",
+    "kind": "documents",
+    "title": {
+      "de": "Referenzschreiben",
+      "en": "Reference letter"
+    },
+    "fields": [
+      {
+        "de": "Person",
+        "en": "Person"
+      },
+      {
+        "de": "Zusammenarbeit",
+        "en": "Collaboration"
+      },
+      {
+        "de": "Zeitraum",
+        "en": "Period"
+      },
+      {
+        "de": "Leistung",
+        "en": "Performance"
+      },
+      {
+        "de": "Beispiele",
+        "en": "Examples"
+      },
+      {
+        "de": "Kontakt",
+        "en": "Contact"
+      }
+    ]
+  },
+  {
+    "id": "work-agreement",
+    "kind": "documents",
+    "title": {
+      "de": "Arbeitsvereinbarung Entwurf",
+      "en": "Working agreement draft"
+    },
+    "fields": [
+      {
+        "de": "Beteiligte",
+        "en": "Parties"
+      },
+      {
+        "de": "Zweck",
+        "en": "Purpose"
+      },
+      {
+        "de": "Arbeitsweise",
+        "en": "Working methods"
+      },
+      {
+        "de": "Kommunikation",
+        "en": "Communication"
+      },
+      {
+        "de": "Konflikte",
+        "en": "Conflicts"
+      },
+      {
+        "de": "Review",
+        "en": "Review"
+      }
+    ]
+  },
+  {
+    "id": "school-report",
+    "kind": "documents",
+    "title": {
+      "de": "Lernstandsbericht",
+      "en": "Learning progress report"
+    },
+    "fields": [
+      {
+        "de": "Fach",
+        "en": "Subject"
+      },
+      {
+        "de": "Lernziele",
+        "en": "Goals"
+      },
+      {
+        "de": "Fortschritt",
+        "en": "Progress"
+      },
+      {
+        "de": "Stärken",
+        "en": "Strengths"
+      },
+      {
+        "de": "Förderbedarf",
+        "en": "Support"
+      },
+      {
+        "de": "Vereinbarung",
+        "en": "Agreement"
+      }
+    ]
+  },
+  {
+    "id": "reading-notes",
+    "kind": "documents",
+    "title": {
+      "de": "Lesenotizen",
+      "en": "Reading notes"
+    },
+    "fields": [
+      {
+        "de": "Werk",
+        "en": "Work"
+      },
+      {
+        "de": "Autor",
+        "en": "Author"
+      },
+      {
+        "de": "Kernaussagen",
+        "en": "Key ideas"
+      },
+      {
+        "de": "Zitate",
+        "en": "Quotes"
+      },
+      {
+        "de": "Fragen",
+        "en": "Questions"
+      },
+      {
+        "de": "Reflexion",
+        "en": "Reflection"
+      }
+    ]
+  },
+  {
+    "id": "experiment-log",
+    "kind": "documents",
+    "title": {
+      "de": "Versuchsprotokoll",
+      "en": "Experiment log"
+    },
+    "fields": [
+      {
+        "de": "Hypothese",
+        "en": "Hypothesis"
+      },
+      {
+        "de": "Material",
+        "en": "Materials"
+      },
+      {
+        "de": "Aufbau",
+        "en": "Setup"
+      },
+      {
+        "de": "Messwerte",
+        "en": "Measurements"
+      },
+      {
+        "de": "Auswertung",
+        "en": "Analysis"
+      },
+      {
+        "de": "Fazit",
+        "en": "Conclusion"
+      }
+    ]
+  },
+  {
+    "id": "lab-safety",
+    "kind": "documents",
+    "title": {
+      "de": "Labor-Sicherheitsblatt",
+      "en": "Lab safety sheet"
+    },
+    "fields": [
+      {
+        "de": "Tätigkeit",
+        "en": "Activity"
+      },
+      {
+        "de": "Gefährdung",
+        "en": "Hazard"
+      },
+      {
+        "de": "Schutzmaßnahmen",
+        "en": "Controls"
+      },
+      {
+        "de": "Notfall",
+        "en": "Emergency"
+      },
+      {
+        "de": "Entsorgung",
+        "en": "Disposal"
+      },
+      {
+        "de": "Prüfung",
+        "en": "Review"
+      }
+    ]
+  },
+  {
+    "id": "exhibition-plan",
+    "kind": "documents",
+    "title": {
+      "de": "Ausstellungsplan",
+      "en": "Exhibition plan"
+    },
+    "fields": [
+      {
+        "de": "Thema",
+        "en": "Theme"
+      },
+      {
+        "de": "Exponate",
+        "en": "Exhibits"
+      },
+      {
+        "de": "Raum",
+        "en": "Layout"
+      },
+      {
+        "de": "Aufbau",
+        "en": "Installation"
+      },
+      {
+        "de": "Vermittlung",
+        "en": "Interpretation"
+      },
+      {
+        "de": "Abbau",
+        "en": "Removal"
+      }
+    ]
+  },
+  {
+    "id": "photo-brief",
+    "kind": "documents",
+    "title": {
+      "de": "Fotobriefing",
+      "en": "Photography brief"
+    },
+    "fields": [
+      {
+        "de": "Motiv",
+        "en": "Subject"
+      },
+      {
+        "de": "Ort",
+        "en": "Location"
+      },
+      {
+        "de": "Stimmung",
+        "en": "Mood"
+      },
+      {
+        "de": "Bildliste",
+        "en": "Shot list"
+      },
+      {
+        "de": "Nutzungsrechte",
+        "en": "Rights"
+      },
+      {
+        "de": "Lieferung",
+        "en": "Delivery"
+      }
+    ]
+  },
+  {
+    "id": "video-script",
+    "kind": "documents",
+    "title": {
+      "de": "Videokonzept",
+      "en": "Video script outline"
+    },
+    "fields": [
+      {
+        "de": "Ziel",
+        "en": "Goal"
+      },
+      {
+        "de": "Publikum",
+        "en": "Audience"
+      },
+      {
+        "de": "Einstieg",
+        "en": "Opening"
+      },
+      {
+        "de": "Szenen",
+        "en": "Scenes"
+      },
+      {
+        "de": "Ton",
+        "en": "Audio"
+      },
+      {
+        "de": "Abschluss",
+        "en": "Ending"
+      }
+    ]
+  },
+  {
+    "id": "podcast-outline",
+    "kind": "documents",
+    "title": {
+      "de": "Podcast-Gliederung",
+      "en": "Podcast outline"
+    },
+    "fields": [
+      {
+        "de": "Thema",
+        "en": "Topic"
+      },
+      {
+        "de": "Gäste",
+        "en": "Guests"
+      },
+      {
+        "de": "Einstieg",
+        "en": "Intro"
+      },
+      {
+        "de": "Fragen",
+        "en": "Questions"
+      },
+      {
+        "de": "Segmente",
+        "en": "Segments"
+      },
+      {
+        "de": "Abspann",
+        "en": "Outro"
+      }
+    ]
+  },
+  {
+    "id": "book-outline",
+    "kind": "documents",
+    "title": {
+      "de": "Buchgliederung",
+      "en": "Book outline"
+    },
+    "fields": [
+      {
+        "de": "Prämisse",
+        "en": "Premise"
+      },
+      {
+        "de": "Zielgruppe",
+        "en": "Audience"
+      },
+      {
+        "de": "Kapitel",
+        "en": "Chapters"
+      },
+      {
+        "de": "Figuren",
+        "en": "Characters"
+      },
+      {
+        "de": "Recherche",
+        "en": "Research"
+      },
+      {
+        "de": "Zeitplan",
+        "en": "Timeline"
+      }
+    ]
+  },
+  {
+    "id": "brand-guideline",
+    "kind": "documents",
+    "title": {
+      "de": "Markenleitfaden",
+      "en": "Brand guideline"
+    },
+    "fields": [
+      {
+        "de": "Mission",
+        "en": "Mission"
+      },
+      {
+        "de": "Tonfall",
+        "en": "Voice"
+      },
+      {
+        "de": "Logo",
+        "en": "Logo"
+      },
+      {
+        "de": "Farben",
+        "en": "Colors"
+      },
+      {
+        "de": "Typografie",
+        "en": "Typography"
+      },
+      {
+        "de": "Anwendungen",
+        "en": "Applications"
+      }
+    ]
+  },
+  {
+    "id": "campaign-brief",
+    "kind": "documents",
+    "title": {
+      "de": "Kampagnenbriefing",
+      "en": "Campaign brief"
+    },
+    "fields": [
+      {
+        "de": "Ziel",
+        "en": "Objective"
+      },
+      {
+        "de": "Publikum",
+        "en": "Audience"
+      },
+      {
+        "de": "Botschaft",
+        "en": "Message"
+      },
+      {
+        "de": "Kanäle",
+        "en": "Channels"
+      },
+      {
+        "de": "Budget",
+        "en": "Budget"
+      },
+      {
+        "de": "Messung",
+        "en": "Measurement"
+      }
+    ]
+  },
+  {
+    "id": "community-plan",
+    "kind": "documents",
+    "title": {
+      "de": "Community-Plan",
+      "en": "Community plan"
+    },
+    "fields": [
+      {
+        "de": "Zweck",
+        "en": "Purpose"
+      },
+      {
+        "de": "Mitglieder",
+        "en": "Members"
+      },
+      {
+        "de": "Regeln",
+        "en": "Rules"
+      },
+      {
+        "de": "Aktivitäten",
+        "en": "Activities"
+      },
+      {
+        "de": "Moderation",
+        "en": "Moderation"
+      },
+      {
+        "de": "Wachstum",
+        "en": "Growth"
+      }
+    ]
+  },
+  {
+    "id": "volunteer-brief",
+    "kind": "documents",
+    "title": {
+      "de": "Ehrenamtsbriefing",
+      "en": "Volunteer brief"
+    },
+    "fields": [
+      {
+        "de": "Aufgabe",
+        "en": "Task"
+      },
+      {
+        "de": "Ort",
+        "en": "Location"
+      },
+      {
+        "de": "Zeitraum",
+        "en": "Time"
+      },
+      {
+        "de": "Ausrüstung",
+        "en": "Equipment"
+      },
+      {
+        "de": "Kontakt",
+        "en": "Contact"
+      },
+      {
+        "de": "Rückmeldung",
+        "en": "Feedback"
+      }
+    ]
+  },
+  {
+    "id": "moving-checklist",
+    "kind": "documents",
+    "title": {
+      "de": "Umzugscheckliste",
+      "en": "Moving checklist"
+    },
+    "fields": [
+      {
+        "de": "Wohnung",
+        "en": "Property"
+      },
+      {
+        "de": "Verträge",
+        "en": "Contracts"
+      },
+      {
+        "de": "Transport",
+        "en": "Transport"
+      },
+      {
+        "de": "Versorger",
+        "en": "Utilities"
+      },
+      {
+        "de": "Ummeldung",
+        "en": "Registration"
+      },
+      {
+        "de": "Übergabe",
+        "en": "Handover"
+      }
+    ]
+  },
+  {
+    "id": "home-maintenance",
+    "kind": "documents",
+    "title": {
+      "de": "Hauswartungsplan",
+      "en": "Home maintenance plan"
+    },
+    "fields": [
+      {
+        "de": "Bereich",
+        "en": "Area"
+      },
+      {
+        "de": "Prüfung",
+        "en": "Inspection"
+      },
+      {
+        "de": "Material",
+        "en": "Materials"
+      },
+      {
+        "de": "Termin",
+        "en": "Date"
+      },
+      {
+        "de": "Kosten",
+        "en": "Costs"
+      },
+      {
+        "de": "Nachweis",
+        "en": "Record"
+      }
+    ]
+  },
+  {
+    "id": "garden-plan",
+    "kind": "documents",
+    "title": {
+      "de": "Gartenplan",
+      "en": "Garden plan"
+    },
+    "fields": [
+      {
+        "de": "Fläche",
+        "en": "Area"
+      },
+      {
+        "de": "Pflanzen",
+        "en": "Plants"
+      },
+      {
+        "de": "Boden",
+        "en": "Soil"
+      },
+      {
+        "de": "Bewässerung",
+        "en": "Watering"
+      },
+      {
+        "de": "Saison",
+        "en": "Season"
+      },
+      {
+        "de": "Pflege",
+        "en": "Maintenance"
+      }
+    ]
+  },
+  {
+    "id": "pet-care",
+    "kind": "documents",
+    "title": {
+      "de": "Tierbetreuungsplan",
+      "en": "Pet care plan"
+    },
+    "fields": [
+      {
+        "de": "Tier",
+        "en": "Pet"
+      },
+      {
+        "de": "Fütterung",
+        "en": "Feeding"
+      },
+      {
+        "de": "Routine",
+        "en": "Routine"
+      },
+      {
+        "de": "Kontakt",
+        "en": "Contact"
+      },
+      {
+        "de": "Besonderheiten",
+        "en": "Notes"
+      },
+      {
+        "de": "Notfallplan",
+        "en": "Emergency plan"
+      }
+    ]
+  },
+  {
+    "id": "personal-review",
+    "kind": "documents",
+    "title": {
+      "de": "Jahresrückblick",
+      "en": "Annual personal review"
+    },
+    "fields": [
+      {
+        "de": "Erfolge",
+        "en": "Achievements"
+      },
+      {
+        "de": "Herausforderungen",
+        "en": "Challenges"
+      },
+      {
+        "de": "Lernen",
+        "en": "Learning"
+      },
+      {
+        "de": "Beziehungen",
+        "en": "Relationships"
+      },
+      {
+        "de": "Prioritäten",
+        "en": "Priorities"
+      },
+      {
+        "de": "Ausblick",
+        "en": "Outlook"
+      }
+    ]
+  },
+  {
+    "id": "rent-comparison",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Mietkostenvergleich",
+      "en": "Rent cost comparison"
+    },
+    "fields": [
+      {
+        "de": "Objekt A",
+        "en": "Property A"
+      },
+      {
+        "de": "Objekt B",
+        "en": "Property B"
+      },
+      {
+        "de": "Objekt C",
+        "en": "Property C"
+      },
+      {
+        "de": "Objekt D",
+        "en": "Property D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Objekt",
+        "en": "Property"
+      },
+      {
+        "de": "Kaltmiete",
+        "en": "Base rent"
+      },
+      {
+        "de": "Nebenkosten",
+        "en": "Utilities"
+      },
+      {
+        "de": "Warmmiete",
+        "en": "Total rent"
+      }
+    ],
+    "op": "add"
+  },
+  {
+    "id": "vehicle-cost",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Fahrzeugkosten",
+      "en": "Vehicle costs"
+    },
+    "fields": [
+      {
+        "de": "Fahrzeug A",
+        "en": "Vehicle A"
+      },
+      {
+        "de": "Fahrzeug B",
+        "en": "Vehicle B"
+      },
+      {
+        "de": "Fahrzeug C",
+        "en": "Vehicle C"
+      },
+      {
+        "de": "Fahrzeug D",
+        "en": "Vehicle D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Fahrzeug",
+        "en": "Vehicle"
+      },
+      {
+        "de": "Fixkosten",
+        "en": "Fixed costs"
+      },
+      {
+        "de": "Variable Kosten",
+        "en": "Variable costs"
+      },
+      {
+        "de": "Summe",
+        "en": "Total"
+      }
+    ],
+    "op": "add"
+  },
+  {
+    "id": "fuel-cost",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Kraftstoffkosten",
+      "en": "Fuel costs"
+    },
+    "fields": [
+      {
+        "de": "Fahrt A",
+        "en": "Trip A"
+      },
+      {
+        "de": "Fahrt B",
+        "en": "Trip B"
+      },
+      {
+        "de": "Fahrt C",
+        "en": "Trip C"
+      },
+      {
+        "de": "Fahrt D",
+        "en": "Trip D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Fahrt",
+        "en": "Trip"
+      },
+      {
+        "de": "Liter",
+        "en": "Liters"
+      },
+      {
+        "de": "Preis je Liter",
+        "en": "Price per liter"
+      },
+      {
+        "de": "Kosten",
+        "en": "Cost"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "meal-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Essensbudget",
+      "en": "Meal budget"
+    },
+    "fields": [
+      {
+        "de": "Mahlzeit A",
+        "en": "Meal A"
+      },
+      {
+        "de": "Mahlzeit B",
+        "en": "Meal B"
+      },
+      {
+        "de": "Mahlzeit C",
+        "en": "Meal C"
+      },
+      {
+        "de": "Mahlzeit D",
+        "en": "Meal D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Mahlzeit",
+        "en": "Meal"
+      },
+      {
+        "de": "Anzahl",
+        "en": "Count"
+      },
+      {
+        "de": "Preis",
+        "en": "Price"
+      },
+      {
+        "de": "Summe",
+        "en": "Total"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "garden-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Gartenbudget",
+      "en": "Garden budget"
+    },
+    "fields": [
+      {
+        "de": "Posten A",
+        "en": "Item A"
+      },
+      {
+        "de": "Posten B",
+        "en": "Item B"
+      },
+      {
+        "de": "Posten C",
+        "en": "Item C"
+      },
+      {
+        "de": "Posten D",
+        "en": "Item D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Posten",
+        "en": "Item"
+      },
+      {
+        "de": "Plan",
+        "en": "Budget"
+      },
+      {
+        "de": "Ist",
+        "en": "Actual"
+      },
+      {
+        "de": "Rest",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "moving-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Umzugsbudget",
+      "en": "Moving budget"
+    },
+    "fields": [
+      {
+        "de": "Posten A",
+        "en": "Item A"
+      },
+      {
+        "de": "Posten B",
+        "en": "Item B"
+      },
+      {
+        "de": "Posten C",
+        "en": "Item C"
+      },
+      {
+        "de": "Posten D",
+        "en": "Item D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Posten",
+        "en": "Item"
+      },
+      {
+        "de": "Plan",
+        "en": "Budget"
+      },
+      {
+        "de": "Ist",
+        "en": "Actual"
+      },
+      {
+        "de": "Rest",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "pet-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Tierhaltungskosten",
+      "en": "Pet budget"
+    },
+    "fields": [
+      {
+        "de": "Kategorie A",
+        "en": "Category A"
+      },
+      {
+        "de": "Kategorie B",
+        "en": "Category B"
+      },
+      {
+        "de": "Kategorie C",
+        "en": "Category C"
+      },
+      {
+        "de": "Kategorie D",
+        "en": "Category D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Kategorie",
+        "en": "Category"
+      },
+      {
+        "de": "Plan",
+        "en": "Budget"
+      },
+      {
+        "de": "Ist",
+        "en": "Actual"
+      },
+      {
+        "de": "Rest",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "gift-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Geschenkbudget",
+      "en": "Gift budget"
+    },
+    "fields": [
+      {
+        "de": "Anlass A",
+        "en": "Event A"
+      },
+      {
+        "de": "Anlass B",
+        "en": "Event B"
+      },
+      {
+        "de": "Anlass C",
+        "en": "Event C"
+      },
+      {
+        "de": "Anlass D",
+        "en": "Event D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Anlass",
+        "en": "Event"
+      },
+      {
+        "de": "Plan",
+        "en": "Budget"
+      },
+      {
+        "de": "Ist",
+        "en": "Actual"
+      },
+      {
+        "de": "Rest",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "home-renovation",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Renovierungskosten",
+      "en": "Renovation costs"
+    },
+    "fields": [
+      {
+        "de": "Gewerk A",
+        "en": "Work A"
+      },
+      {
+        "de": "Gewerk B",
+        "en": "Work B"
+      },
+      {
+        "de": "Gewerk C",
+        "en": "Work C"
+      },
+      {
+        "de": "Gewerk D",
+        "en": "Work D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Gewerk",
+        "en": "Work"
+      },
+      {
+        "de": "Material",
+        "en": "Materials"
+      },
+      {
+        "de": "Arbeit",
+        "en": "Labor"
+      },
+      {
+        "de": "Summe",
+        "en": "Total"
+      }
+    ],
+    "op": "add"
+  },
+  {
+    "id": "equipment-rental",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Gerätemiete",
+      "en": "Equipment rental"
+    },
+    "fields": [
+      {
+        "de": "Gerät A",
+        "en": "Equipment A"
+      },
+      {
+        "de": "Gerät B",
+        "en": "Equipment B"
+      },
+      {
+        "de": "Gerät C",
+        "en": "Equipment C"
+      },
+      {
+        "de": "Gerät D",
+        "en": "Equipment D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Gerät",
+        "en": "Equipment"
+      },
+      {
+        "de": "Tage",
+        "en": "Days"
+      },
+      {
+        "de": "Tagessatz",
+        "en": "Daily rate"
+      },
+      {
+        "de": "Kosten",
+        "en": "Cost"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "print-cost",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Druckkosten",
+      "en": "Printing costs"
+    },
+    "fields": [
+      {
+        "de": "Produkt A",
+        "en": "Product A"
+      },
+      {
+        "de": "Produkt B",
+        "en": "Product B"
+      },
+      {
+        "de": "Produkt C",
+        "en": "Product C"
+      },
+      {
+        "de": "Produkt D",
+        "en": "Product D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Produkt",
+        "en": "Product"
+      },
+      {
+        "de": "Auflage",
+        "en": "Quantity"
+      },
+      {
+        "de": "Stückpreis",
+        "en": "Unit price"
+      },
+      {
+        "de": "Kosten",
+        "en": "Cost"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "shipping-cost",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Versandkosten",
+      "en": "Shipping costs"
+    },
+    "fields": [
+      {
+        "de": "Zone A",
+        "en": "Zone A"
+      },
+      {
+        "de": "Zone B",
+        "en": "Zone B"
+      },
+      {
+        "de": "Zone C",
+        "en": "Zone C"
+      },
+      {
+        "de": "Zone D",
+        "en": "Zone D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Zone",
+        "en": "Zone"
+      },
+      {
+        "de": "Pakete",
+        "en": "Parcels"
+      },
+      {
+        "de": "Satz",
+        "en": "Rate"
+      },
+      {
+        "de": "Kosten",
+        "en": "Cost"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "warehouse-space",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Lagerflächenplan",
+      "en": "Warehouse space"
+    },
+    "fields": [
+      {
+        "de": "Zone A",
+        "en": "Zone A"
+      },
+      {
+        "de": "Zone B",
+        "en": "Zone B"
+      },
+      {
+        "de": "Zone C",
+        "en": "Zone C"
+      },
+      {
+        "de": "Zone D",
+        "en": "Zone D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Zone",
+        "en": "Zone"
+      },
+      {
+        "de": "Fläche",
+        "en": "Capacity"
+      },
+      {
+        "de": "Belegt",
+        "en": "Occupied"
+      },
+      {
+        "de": "Frei",
+        "en": "Available"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "manufacturing-yield",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Produktionsausbeute",
+      "en": "Production yield"
+    },
+    "fields": [
+      {
+        "de": "Los A",
+        "en": "Lot A"
+      },
+      {
+        "de": "Los B",
+        "en": "Lot B"
+      },
+      {
+        "de": "Los C",
+        "en": "Lot C"
+      },
+      {
+        "de": "Los D",
+        "en": "Lot D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Los",
+        "en": "Lot"
+      },
+      {
+        "de": "Produziert",
+        "en": "Produced"
+      },
+      {
+        "de": "Ausschuss",
+        "en": "Rejected"
+      },
+      {
+        "de": "Gutmenge",
+        "en": "Accepted"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "stock-reorder",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Nachbestellbedarf",
+      "en": "Stock replenishment"
+    },
+    "fields": [
+      {
+        "de": "Artikel A",
+        "en": "Item A"
+      },
+      {
+        "de": "Artikel B",
+        "en": "Item B"
+      },
+      {
+        "de": "Artikel C",
+        "en": "Item C"
+      },
+      {
+        "de": "Artikel D",
+        "en": "Item D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Artikel",
+        "en": "Item"
+      },
+      {
+        "de": "Zielbestand",
+        "en": "Target stock"
+      },
+      {
+        "de": "Bestand",
+        "en": "Stock"
+      },
+      {
+        "de": "Bedarf",
+        "en": "Gap"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "support-capacity",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Supportkapazität",
+      "en": "Support capacity"
+    },
+    "fields": [
+      {
+        "de": "Team A",
+        "en": "Team A"
+      },
+      {
+        "de": "Team B",
+        "en": "Team B"
+      },
+      {
+        "de": "Team C",
+        "en": "Team C"
+      },
+      {
+        "de": "Team D",
+        "en": "Team D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Team",
+        "en": "Team"
+      },
+      {
+        "de": "Kapazität",
+        "en": "Capacity"
+      },
+      {
+        "de": "Anfragen",
+        "en": "Requests"
+      },
+      {
+        "de": "Puffer",
+        "en": "Buffer"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "defect-count",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Fehlerzählung",
+      "en": "Defect count"
+    },
+    "fields": [
+      {
+        "de": "Modul A",
+        "en": "Module A"
+      },
+      {
+        "de": "Modul B",
+        "en": "Module B"
+      },
+      {
+        "de": "Modul C",
+        "en": "Module C"
+      },
+      {
+        "de": "Modul D",
+        "en": "Module D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Modul",
+        "en": "Module"
+      },
+      {
+        "de": "Offen",
+        "en": "Open"
+      },
+      {
+        "de": "Behoben",
+        "en": "Fixed"
+      },
+      {
+        "de": "Gesamt",
+        "en": "Total"
+      }
+    ],
+    "op": "add"
+  },
+  {
+    "id": "test-coverage-plan",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Testfallplanung",
+      "en": "Test case plan"
+    },
+    "fields": [
+      {
+        "de": "Typ A",
+        "en": "Type A"
+      },
+      {
+        "de": "Typ B",
+        "en": "Type B"
+      },
+      {
+        "de": "Typ C",
+        "en": "Type C"
+      },
+      {
+        "de": "Typ D",
+        "en": "Type D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Typ",
+        "en": "Type"
+      },
+      {
+        "de": "Geplant",
+        "en": "Planned"
+      },
+      {
+        "de": "Ausgeführt",
+        "en": "Executed"
+      },
+      {
+        "de": "Offen",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "release-effort",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Release-Aufwand",
+      "en": "Release effort"
+    },
+    "fields": [
+      {
+        "de": "Phase A",
+        "en": "Phase A"
+      },
+      {
+        "de": "Phase B",
+        "en": "Phase B"
+      },
+      {
+        "de": "Phase C",
+        "en": "Phase C"
+      },
+      {
+        "de": "Phase D",
+        "en": "Phase D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Phase",
+        "en": "Phase"
+      },
+      {
+        "de": "Stunden",
+        "en": "Hours"
+      },
+      {
+        "de": "Satz",
+        "en": "Rate"
+      },
+      {
+        "de": "Kosten",
+        "en": "Cost"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "server-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Serverbudget",
+      "en": "Server budget"
+    },
+    "fields": [
+      {
+        "de": "Ressource A",
+        "en": "Resource A"
+      },
+      {
+        "de": "Ressource B",
+        "en": "Resource B"
+      },
+      {
+        "de": "Ressource C",
+        "en": "Resource C"
+      },
+      {
+        "de": "Ressource D",
+        "en": "Resource D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Ressource",
+        "en": "Resource"
+      },
+      {
+        "de": "Plan",
+        "en": "Budget"
+      },
+      {
+        "de": "Ist",
+        "en": "Actual"
+      },
+      {
+        "de": "Rest",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "license-cost",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Lizenzkosten",
+      "en": "License costs"
+    },
+    "fields": [
+      {
+        "de": "Produkt A",
+        "en": "Product A"
+      },
+      {
+        "de": "Produkt B",
+        "en": "Product B"
+      },
+      {
+        "de": "Produkt C",
+        "en": "Product C"
+      },
+      {
+        "de": "Produkt D",
+        "en": "Product D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Produkt",
+        "en": "Product"
+      },
+      {
+        "de": "Lizenzen",
+        "en": "Seats"
+      },
+      {
+        "de": "Preis",
+        "en": "Price"
+      },
+      {
+        "de": "Kosten",
+        "en": "Cost"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "consulting-cost",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Beratungskosten",
+      "en": "Consulting costs"
+    },
+    "fields": [
+      {
+        "de": "Leistung A",
+        "en": "Service A"
+      },
+      {
+        "de": "Leistung B",
+        "en": "Service B"
+      },
+      {
+        "de": "Leistung C",
+        "en": "Service C"
+      },
+      {
+        "de": "Leistung D",
+        "en": "Service D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Leistung",
+        "en": "Service"
+      },
+      {
+        "de": "Stunden",
+        "en": "Hours"
+      },
+      {
+        "de": "Satz",
+        "en": "Rate"
+      },
+      {
+        "de": "Honorar",
+        "en": "Fee"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "course-revenue",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Kurserlöse",
+      "en": "Course revenue"
+    },
+    "fields": [
+      {
+        "de": "Kurs A",
+        "en": "Course A"
+      },
+      {
+        "de": "Kurs B",
+        "en": "Course B"
+      },
+      {
+        "de": "Kurs C",
+        "en": "Course C"
+      },
+      {
+        "de": "Kurs D",
+        "en": "Course D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Kurs",
+        "en": "Course"
+      },
+      {
+        "de": "Teilnehmer",
+        "en": "Attendees"
+      },
+      {
+        "de": "Gebühr",
+        "en": "Fee"
+      },
+      {
+        "de": "Erlös",
+        "en": "Revenue"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "ticket-revenue",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Ticketerlöse",
+      "en": "Ticket revenue"
+    },
+    "fields": [
+      {
+        "de": "Kategorie A",
+        "en": "Tier A"
+      },
+      {
+        "de": "Kategorie B",
+        "en": "Tier B"
+      },
+      {
+        "de": "Kategorie C",
+        "en": "Tier C"
+      },
+      {
+        "de": "Kategorie D",
+        "en": "Tier D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Kategorie",
+        "en": "Tier"
+      },
+      {
+        "de": "Tickets",
+        "en": "Tickets"
+      },
+      {
+        "de": "Preis",
+        "en": "Price"
+      },
+      {
+        "de": "Erlös",
+        "en": "Revenue"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "membership-revenue",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Mitgliedsbeiträge",
+      "en": "Membership revenue"
+    },
+    "fields": [
+      {
+        "de": "Gruppe A",
+        "en": "Group A"
+      },
+      {
+        "de": "Gruppe B",
+        "en": "Group B"
+      },
+      {
+        "de": "Gruppe C",
+        "en": "Group C"
+      },
+      {
+        "de": "Gruppe D",
+        "en": "Group D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Gruppe",
+        "en": "Group"
+      },
+      {
+        "de": "Mitglieder",
+        "en": "Members"
+      },
+      {
+        "de": "Beitrag",
+        "en": "Fee"
+      },
+      {
+        "de": "Erlös",
+        "en": "Revenue"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "sponsor-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Sponsoringbudget",
+      "en": "Sponsor budget"
+    },
+    "fields": [
+      {
+        "de": "Sponsor A",
+        "en": "Sponsor A"
+      },
+      {
+        "de": "Sponsor B",
+        "en": "Sponsor B"
+      },
+      {
+        "de": "Sponsor C",
+        "en": "Sponsor C"
+      },
+      {
+        "de": "Sponsor D",
+        "en": "Sponsor D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Sponsor",
+        "en": "Sponsor"
+      },
+      {
+        "de": "Zusage",
+        "en": "Pledge"
+      },
+      {
+        "de": "Eingang",
+        "en": "Received"
+      },
+      {
+        "de": "Offen",
+        "en": "Outstanding"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "grant-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Förderbudget",
+      "en": "Grant budget"
+    },
+    "fields": [
+      {
+        "de": "Posten A",
+        "en": "Item A"
+      },
+      {
+        "de": "Posten B",
+        "en": "Item B"
+      },
+      {
+        "de": "Posten C",
+        "en": "Item C"
+      },
+      {
+        "de": "Posten D",
+        "en": "Item D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Posten",
+        "en": "Item"
+      },
+      {
+        "de": "Bewilligt",
+        "en": "Approved"
+      },
+      {
+        "de": "Verbraucht",
+        "en": "Spent"
+      },
+      {
+        "de": "Rest",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "festival-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Festivalbudget",
+      "en": "Festival budget"
+    },
+    "fields": [
+      {
+        "de": "Posten A",
+        "en": "Item A"
+      },
+      {
+        "de": "Posten B",
+        "en": "Item B"
+      },
+      {
+        "de": "Posten C",
+        "en": "Item C"
+      },
+      {
+        "de": "Posten D",
+        "en": "Item D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Posten",
+        "en": "Item"
+      },
+      {
+        "de": "Plan",
+        "en": "Budget"
+      },
+      {
+        "de": "Ist",
+        "en": "Actual"
+      },
+      {
+        "de": "Rest",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "library-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Bibliotheksbudget",
+      "en": "Library budget"
+    },
+    "fields": [
+      {
+        "de": "Kategorie A",
+        "en": "Category A"
+      },
+      {
+        "de": "Kategorie B",
+        "en": "Category B"
+      },
+      {
+        "de": "Kategorie C",
+        "en": "Category C"
+      },
+      {
+        "de": "Kategorie D",
+        "en": "Category D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Kategorie",
+        "en": "Category"
+      },
+      {
+        "de": "Budget",
+        "en": "Budget"
+      },
+      {
+        "de": "Ausgabe",
+        "en": "Spend"
+      },
+      {
+        "de": "Rest",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "classroom-supplies",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Klassenmaterial",
+      "en": "Classroom supplies"
+    },
+    "fields": [
+      {
+        "de": "Artikel A",
+        "en": "Item A"
+      },
+      {
+        "de": "Artikel B",
+        "en": "Item B"
+      },
+      {
+        "de": "Artikel C",
+        "en": "Item C"
+      },
+      {
+        "de": "Artikel D",
+        "en": "Item D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Artikel",
+        "en": "Item"
+      },
+      {
+        "de": "Menge",
+        "en": "Quantity"
+      },
+      {
+        "de": "Preis",
+        "en": "Price"
+      },
+      {
+        "de": "Kosten",
+        "en": "Cost"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "reading-goals",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Leseziel",
+      "en": "Reading goals"
+    },
+    "fields": [
+      {
+        "de": "Zeitraum A",
+        "en": "Period A"
+      },
+      {
+        "de": "Zeitraum B",
+        "en": "Period B"
+      },
+      {
+        "de": "Zeitraum C",
+        "en": "Period C"
+      },
+      {
+        "de": "Zeitraum D",
+        "en": "Period D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Zeitraum",
+        "en": "Period"
+      },
+      {
+        "de": "Zielseiten",
+        "en": "Target pages"
+      },
+      {
+        "de": "Gelesen",
+        "en": "Read"
+      },
+      {
+        "de": "Rest",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "practice-hours",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Übungsstunden",
+      "en": "Practice hours"
+    },
+    "fields": [
+      {
+        "de": "Einheit A",
+        "en": "Session A"
+      },
+      {
+        "de": "Einheit B",
+        "en": "Session B"
+      },
+      {
+        "de": "Einheit C",
+        "en": "Session C"
+      },
+      {
+        "de": "Einheit D",
+        "en": "Session D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Einheit",
+        "en": "Session"
+      },
+      {
+        "de": "Soll",
+        "en": "Target"
+      },
+      {
+        "de": "Ist",
+        "en": "Actual"
+      },
+      {
+        "de": "Rest",
+        "en": "Remaining"
+      }
+    ],
+    "op": "diff"
+  },
+  {
+    "id": "water-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Wasserverbrauch",
+      "en": "Water budget"
+    },
+    "fields": [
+      {
+        "de": "Bereich A",
+        "en": "Area A"
+      },
+      {
+        "de": "Bereich B",
+        "en": "Area B"
+      },
+      {
+        "de": "Bereich C",
+        "en": "Area C"
+      },
+      {
+        "de": "Bereich D",
+        "en": "Area D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Bereich",
+        "en": "Area"
+      },
+      {
+        "de": "Menge m3",
+        "en": "Volume m3"
+      },
+      {
+        "de": "Preis je m3",
+        "en": "Rate per m3"
+      },
+      {
+        "de": "Kosten",
+        "en": "Cost"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "repair-budget",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Reparaturkosten",
+      "en": "Repair budget"
+    },
+    "fields": [
+      {
+        "de": "Gerät A",
+        "en": "Asset A"
+      },
+      {
+        "de": "Gerät B",
+        "en": "Asset B"
+      },
+      {
+        "de": "Gerät C",
+        "en": "Asset C"
+      },
+      {
+        "de": "Gerät D",
+        "en": "Asset D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Gerät",
+        "en": "Asset"
+      },
+      {
+        "de": "Teile",
+        "en": "Parts"
+      },
+      {
+        "de": "Arbeit",
+        "en": "Labor"
+      },
+      {
+        "de": "Summe",
+        "en": "Total"
+      }
+    ],
+    "op": "add"
+  },
+  {
+    "id": "market-stall",
+    "kind": "spreadsheets",
+    "title": {
+      "de": "Marktstand-Kalkulation",
+      "en": "Market stall calculation"
+    },
+    "fields": [
+      {
+        "de": "Ware A",
+        "en": "Product A"
+      },
+      {
+        "de": "Ware B",
+        "en": "Product B"
+      },
+      {
+        "de": "Ware C",
+        "en": "Product C"
+      },
+      {
+        "de": "Ware D",
+        "en": "Product D"
+      }
+    ],
+    "headers": [
+      {
+        "de": "Ware",
+        "en": "Product"
+      },
+      {
+        "de": "Stückzahl",
+        "en": "Units"
+      },
+      {
+        "de": "Preis",
+        "en": "Price"
+      },
+      {
+        "de": "Erlös",
+        "en": "Revenue"
+      }
+    ],
+    "op": "mul"
+  },
+  {
+    "id": "product-launch",
+    "kind": "presentations",
+    "title": {
+      "de": "Produkteinführung",
+      "en": "Product launch"
+    },
+    "fields": [
+      {
+        "de": "Zielgruppe",
+        "en": "Audience"
+      },
+      {
+        "de": "Positionierung",
+        "en": "Positioning"
+      },
+      {
+        "de": "Launchplan",
+        "en": "Launch plan"
+      },
+      {
+        "de": "Kanäle",
+        "en": "Channels"
+      },
+      {
+        "de": "Erfolgskriterien",
+        "en": "Metrics"
+      },
+      {
+        "de": "Team",
+        "en": "Team"
+      }
+    ]
+  },
+  {
+    "id": "board-meeting",
+    "kind": "presentations",
+    "title": {
+      "de": "Vorstandssitzung",
+      "en": "Board meeting"
+    },
+    "fields": [
+      {
+        "de": "Agenda",
+        "en": "Agenda"
+      },
+      {
+        "de": "Geschäftslage",
+        "en": "Business status"
+      },
+      {
+        "de": "Finanzen",
+        "en": "Financials"
+      },
+      {
+        "de": "Risiken",
+        "en": "Risks"
+      },
+      {
+        "de": "Beschlüsse",
+        "en": "Decisions"
+      },
+      {
+        "de": "Folgetermin",
+        "en": "Follow-up"
+      }
+    ]
+  },
+  {
+    "id": "quarterly-review",
+    "kind": "presentations",
+    "title": {
+      "de": "Quartalsreview",
+      "en": "Quarterly review"
+    },
+    "fields": [
+      {
+        "de": "Ziele",
+        "en": "Goals"
+      },
+      {
+        "de": "Ergebnisse",
+        "en": "Results"
+      },
+      {
+        "de": "Abweichungen",
+        "en": "Variances"
+      },
+      {
+        "de": "Maßnahmen",
+        "en": "Actions"
+      },
+      {
+        "de": "Ressourcen",
+        "en": "Resources"
+      },
+      {
+        "de": "Ausblick",
+        "en": "Outlook"
+      }
+    ]
+  },
+  {
+    "id": "customer-onboarding",
+    "kind": "presentations",
+    "title": {
+      "de": "Kundeneinführung",
+      "en": "Customer onboarding"
+    },
+    "fields": [
+      {
+        "de": "Willkommen",
+        "en": "Welcome"
+      },
+      {
+        "de": "Zielbild",
+        "en": "Goals"
+      },
+      {
+        "de": "Einrichtung",
+        "en": "Setup"
+      },
+      {
+        "de": "Schulung",
+        "en": "Training"
+      },
+      {
+        "de": "Kontakt",
+        "en": "Contact"
+      },
+      {
+        "de": "Zeitplan",
+        "en": "Timeline"
+      }
+    ]
+  },
+  {
+    "id": "vendor-pitch",
+    "kind": "presentations",
+    "title": {
+      "de": "Lieferantenvorstellung",
+      "en": "Vendor pitch"
+    },
+    "fields": [
+      {
+        "de": "Profil",
+        "en": "Profile"
+      },
+      {
+        "de": "Leistungen",
+        "en": "Services"
+      },
+      {
+        "de": "Qualität",
+        "en": "Quality"
+      },
+      {
+        "de": "Kapazität",
+        "en": "Capacity"
+      },
+      {
+        "de": "Referenzen",
+        "en": "References"
+      },
+      {
+        "de": "Angebot",
+        "en": "Offer"
+      }
+    ]
+  },
+  {
+    "id": "investment-overview",
+    "kind": "presentations",
+    "title": {
+      "de": "Investitionsübersicht",
+      "en": "Investment overview"
+    },
+    "fields": [
+      {
+        "de": "Ziel",
+        "en": "Objective"
+      },
+      {
+        "de": "Annahmen",
+        "en": "Assumptions"
+      },
+      {
+        "de": "Kosten",
+        "en": "Costs"
+      },
+      {
+        "de": "Risiken",
+        "en": "Risks"
+      },
+      {
+        "de": "Szenarien",
+        "en": "Scenarios"
+      },
+      {
+        "de": "Entscheidung",
+        "en": "Decision"
+      }
+    ]
+  },
+  {
+    "id": "change-briefing",
+    "kind": "presentations",
+    "title": {
+      "de": "Änderungsbriefing",
+      "en": "Change briefing"
+    },
+    "fields": [
+      {
+        "de": "Anlass",
+        "en": "Reason"
+      },
+      {
+        "de": "Betroffene",
+        "en": "Affected parties"
+      },
+      {
+        "de": "Umsetzung",
+        "en": "Implementation"
+      },
+      {
+        "de": "Risiken",
+        "en": "Risks"
+      },
+      {
+        "de": "Kommunikation",
+        "en": "Communication"
+      },
+      {
+        "de": "Zeitplan",
+        "en": "Timeline"
+      }
+    ]
+  },
+  {
+    "id": "migration-briefing",
+    "kind": "presentations",
+    "title": {
+      "de": "Migrationsbriefing",
+      "en": "Migration briefing"
+    },
+    "fields": [
+      {
+        "de": "Quellsystem",
+        "en": "Source"
+      },
+      {
+        "de": "Zielsystem",
+        "en": "Target"
+      },
+      {
+        "de": "Phasen",
+        "en": "Phases"
+      },
+      {
+        "de": "Rückfallplan",
+        "en": "Rollback"
+      },
+      {
+        "de": "Abnahme",
+        "en": "Acceptance"
+      },
+      {
+        "de": "Verantwortung",
+        "en": "Ownership"
+      }
+    ]
+  },
+  {
+    "id": "service-overview",
+    "kind": "presentations",
+    "title": {
+      "de": "Serviceübersicht",
+      "en": "Service overview"
+    },
+    "fields": [
+      {
+        "de": "Dienst",
+        "en": "Service"
+      },
+      {
+        "de": "Kunden",
+        "en": "Customers"
+      },
+      {
+        "de": "Leistungsumfang",
+        "en": "Scope"
+      },
+      {
+        "de": "Kennzahlen",
+        "en": "Metrics"
+      },
+      {
+        "de": "Support",
+        "en": "Support"
+      },
+      {
+        "de": "Kontakt",
+        "en": "Contact"
+      }
+    ]
+  },
+  {
+    "id": "quality-review",
+    "kind": "presentations",
+    "title": {
+      "de": "Qualitätsreview",
+      "en": "Quality review"
+    },
+    "fields": [
+      {
+        "de": "Kriterien",
+        "en": "Criteria"
+      },
+      {
+        "de": "Messung",
+        "en": "Measurements"
+      },
+      {
+        "de": "Abweichungen",
+        "en": "Deviations"
+      },
+      {
+        "de": "Ursachen",
+        "en": "Causes"
+      },
+      {
+        "de": "Maßnahmen",
+        "en": "Actions"
+      },
+      {
+        "de": "Review",
+        "en": "Review"
+      }
+    ]
+  },
+  {
+    "id": "research-poster",
+    "kind": "presentations",
+    "title": {
+      "de": "Forschungsposter",
+      "en": "Research poster deck"
+    },
+    "fields": [
+      {
+        "de": "Hintergrund",
+        "en": "Background"
+      },
+      {
+        "de": "Fragestellung",
+        "en": "Question"
+      },
+      {
+        "de": "Methodik",
+        "en": "Methods"
+      },
+      {
+        "de": "Resultate",
+        "en": "Results"
+      },
+      {
+        "de": "Limitationen",
+        "en": "Limitations"
+      },
+      {
+        "de": "Quellen",
+        "en": "References"
+      }
+    ]
+  },
+  {
+    "id": "student-presentation",
+    "kind": "presentations",
+    "title": {
+      "de": "Schülervortrag",
+      "en": "Student presentation"
+    },
+    "fields": [
+      {
+        "de": "Thema",
+        "en": "Topic"
+      },
+      {
+        "de": "Einführung",
+        "en": "Intro"
+      },
+      {
+        "de": "Hauptteil",
+        "en": "Main points"
+      },
+      {
+        "de": "Beispiel",
+        "en": "Example"
+      },
+      {
+        "de": "Fazit",
+        "en": "Conclusion"
+      },
+      {
+        "de": "Quellen",
+        "en": "Sources"
+      }
+    ]
+  },
+  {
+    "id": "book-review",
+    "kind": "presentations",
+    "title": {
+      "de": "Buchvorstellung",
+      "en": "Book presentation"
+    },
+    "fields": [
+      {
+        "de": "Autor",
+        "en": "Author"
+      },
+      {
+        "de": "Handlung",
+        "en": "Plot"
+      },
+      {
+        "de": "Figuren",
+        "en": "Characters"
+      },
+      {
+        "de": "Themen",
+        "en": "Themes"
+      },
+      {
+        "de": "Bewertung",
+        "en": "Review"
+      },
+      {
+        "de": "Diskussion",
+        "en": "Discussion"
+      }
+    ]
+  },
+  {
+    "id": "science-demo",
+    "kind": "presentations",
+    "title": {
+      "de": "Wissenschaftsdemo",
+      "en": "Science demonstration"
+    },
+    "fields": [
+      {
+        "de": "Frage",
+        "en": "Question"
+      },
+      {
+        "de": "Material",
+        "en": "Materials"
+      },
+      {
+        "de": "Versuch",
+        "en": "Experiment"
+      },
+      {
+        "de": "Beobachtung",
+        "en": "Observation"
+      },
+      {
+        "de": "Erklärung",
+        "en": "Explanation"
+      },
+      {
+        "de": "Sicherheit",
+        "en": "Safety"
+      }
+    ]
+  },
+  {
+    "id": "museum-tour",
+    "kind": "presentations",
+    "title": {
+      "de": "Museumsführung",
+      "en": "Museum tour"
+    },
+    "fields": [
+      {
+        "de": "Thema",
+        "en": "Theme"
+      },
+      {
+        "de": "Objekt A",
+        "en": "Object A"
+      },
+      {
+        "de": "Objekt B",
+        "en": "Object B"
+      },
+      {
+        "de": "Kontext",
+        "en": "Context"
+      },
+      {
+        "de": "Fragen",
+        "en": "Questions"
+      },
+      {
+        "de": "Abschluss",
+        "en": "Closing"
+      }
+    ]
+  },
+  {
+    "id": "travel-presentation",
+    "kind": "presentations",
+    "title": {
+      "de": "Reisepräsentation",
+      "en": "Travel presentation"
+    },
+    "fields": [
+      {
+        "de": "Ziel",
+        "en": "Destination"
+      },
+      {
+        "de": "Route",
+        "en": "Route"
+      },
+      {
+        "de": "Kultur",
+        "en": "Culture"
+      },
+      {
+        "de": "Aktivitäten",
+        "en": "Activities"
+      },
+      {
+        "de": "Budget",
+        "en": "Budget"
+      },
+      {
+        "de": "Tipps",
+        "en": "Tips"
+      }
+    ]
+  },
+  {
+    "id": "photo-portfolio",
+    "kind": "presentations",
+    "title": {
+      "de": "Fotoportfolio",
+      "en": "Photography portfolio"
+    },
+    "fields": [
+      {
+        "de": "Stil",
+        "en": "Style"
+      },
+      {
+        "de": "Serie A",
+        "en": "Series A"
+      },
+      {
+        "de": "Serie B",
+        "en": "Series B"
+      },
+      {
+        "de": "Prozess",
+        "en": "Process"
+      },
+      {
+        "de": "Referenzen",
+        "en": "References"
+      },
+      {
+        "de": "Kontakt",
+        "en": "Contact"
+      }
+    ]
+  },
+  {
+    "id": "creative-concept",
+    "kind": "presentations",
+    "title": {
+      "de": "Kreativkonzept",
+      "en": "Creative concept"
+    },
+    "fields": [
+      {
+        "de": "Briefing",
+        "en": "Brief"
+      },
+      {
+        "de": "Inspiration",
+        "en": "Inspiration"
+      },
+      {
+        "de": "Konzept",
+        "en": "Concept"
+      },
+      {
+        "de": "Gestaltung",
+        "en": "Design"
+      },
+      {
+        "de": "Produktion",
+        "en": "Production"
+      },
+      {
+        "de": "Abnahme",
+        "en": "Acceptance"
+      }
+    ]
+  },
+  {
+    "id": "film-pitch",
+    "kind": "presentations",
+    "title": {
+      "de": "Filmpitch",
+      "en": "Film pitch"
+    },
+    "fields": [
+      {
+        "de": "Logline",
+        "en": "Logline"
+      },
+      {
+        "de": "Figuren",
+        "en": "Characters"
+      },
+      {
+        "de": "Welt",
+        "en": "World"
+      },
+      {
+        "de": "Handlung",
+        "en": "Story"
+      },
+      {
+        "de": "Stil",
+        "en": "Style"
+      },
+      {
+        "de": "Produktion",
+        "en": "Production"
+      }
+    ]
+  },
+  {
+    "id": "music-project",
+    "kind": "presentations",
+    "title": {
+      "de": "Musikprojekt",
+      "en": "Music project"
+    },
+    "fields": [
+      {
+        "de": "Konzept",
+        "en": "Concept"
+      },
+      {
+        "de": "Genre",
+        "en": "Genre"
+      },
+      {
+        "de": "Tracks",
+        "en": "Tracks"
+      },
+      {
+        "de": "Produktion",
+        "en": "Production"
+      },
+      {
+        "de": "Release",
+        "en": "Release"
+      },
+      {
+        "de": "Team",
+        "en": "Team"
+      }
+    ]
+  },
+  {
+    "id": "community-update",
+    "kind": "presentations",
+    "title": {
+      "de": "Community-Update",
+      "en": "Community update"
+    },
+    "fields": [
+      {
+        "de": "Mitglieder",
+        "en": "Members"
+      },
+      {
+        "de": "Aktivitäten",
+        "en": "Activities"
+      },
+      {
+        "de": "Feedback",
+        "en": "Feedback"
+      },
+      {
+        "de": "Herausforderungen",
+        "en": "Challenges"
+      },
+      {
+        "de": "Termine",
+        "en": "Events"
+      },
+      {
+        "de": "Mitwirkung",
+        "en": "Participation"
+      }
+    ]
+  },
+  {
+    "id": "fundraiser-pitch",
+    "kind": "presentations",
+    "title": {
+      "de": "Spendenkampagne",
+      "en": "Fundraiser pitch"
+    },
+    "fields": [
+      {
+        "de": "Bedarf",
+        "en": "Need"
+      },
+      {
+        "de": "Ziel",
+        "en": "Goal"
+      },
+      {
+        "de": "Verwendung",
+        "en": "Use of funds"
+      },
+      {
+        "de": "Wirkung",
+        "en": "Impact"
+      },
+      {
+        "de": "Transparenz",
+        "en": "Transparency"
+      },
+      {
+        "de": "Aufruf",
+        "en": "Call to action"
+      }
+    ]
+  },
+  {
+    "id": "volunteer-training",
+    "kind": "presentations",
+    "title": {
+      "de": "Ehrenamtsschulung",
+      "en": "Volunteer training"
+    },
+    "fields": [
+      {
+        "de": "Rolle",
+        "en": "Role"
+      },
+      {
+        "de": "Ablauf",
+        "en": "Process"
+      },
+      {
+        "de": "Verhalten",
+        "en": "Conduct"
+      },
+      {
+        "de": "Sicherheit",
+        "en": "Safety"
+      },
+      {
+        "de": "Kontakt",
+        "en": "Contact"
+      },
+      {
+        "de": "Übung",
+        "en": "Practice"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-review",
+    "kind": "presentations",
+    "title": {
+      "de": "Nachhaltigkeitsreview",
+      "en": "Sustainability review"
+    },
+    "fields": [
+      {
+        "de": "Ausgangslage",
+        "en": "Baseline"
+      },
+      {
+        "de": "Verbrauch",
+        "en": "Consumption"
+      },
+      {
+        "de": "Ziele",
+        "en": "Targets"
+      },
+      {
+        "de": "Maßnahmen",
+        "en": "Actions"
+      },
+      {
+        "de": "Messung",
+        "en": "Metrics"
+      },
+      {
+        "de": "Ausblick",
+        "en": "Outlook"
+      }
+    ]
+  },
+  {
+    "id": "annual-personal-plan",
+    "kind": "presentations",
+    "title": {
+      "de": "Persönlicher Jahresplan",
+      "en": "Personal annual plan"
+    },
+    "fields": [
+      {
+        "de": "Vision",
+        "en": "Vision"
+      },
+      {
+        "de": "Prioritäten",
+        "en": "Priorities"
+      },
+      {
+        "de": "Gewohnheiten",
+        "en": "Habits"
+      },
+      {
+        "de": "Ressourcen",
+        "en": "Resources"
+      },
+      {
+        "de": "Meilensteine",
+        "en": "Milestones"
+      },
+      {
+        "de": "Reflexion",
+        "en": "Reflection"
+      }
+    ]
   }
 ]

@@ -19,7 +19,7 @@ def main():
             browser=p.chromium.launch(executable_path=executable)
             page=browser.new_page(accept_downloads=True)
             page.goto(url);page.locator('[data-family]').first.wait_for()
-            assert page.locator('[data-family]').count()==100
+            assert page.locator('[data-family]').count()==200
             page.locator('#search').fill('Lebenslauf')
             assert page.locator('[data-family]').count()==1
             card=page.locator('[data-family="cv"]');card.get_by_role('button',name='☆ Favorit',exact=True).click()
@@ -27,6 +27,16 @@ def main():
             assert page.locator('[data-family]').count()==1
             page.locator('#preview').get_by_label('Titel / Title').fill('My edited CV')
             assert page.locator('.paper h3').inner_text()=='My edited CV'
+            page.reload();page.locator('#favoritesOnly').check()
+            assert page.locator('.paper h3').inner_text()=='My edited CV'
+            first=page.locator('.block').nth(0).locator('span').inner_text()
+            second=page.locator('.block').nth(1).locator('span').inner_text()
+            page.locator('.block').nth(0).drag_to(page.locator('.block').nth(1))
+            assert page.locator('.block').nth(0).locator('span').inner_text()==second
+            page.reload();page.locator('#favoritesOnly').check()
+            assert page.locator('.block').nth(0).locator('span').inner_text()==second
+            with page.expect_download() as form: page.locator('#preview').get_by_role('button',name='PDF-Formular',exact=True).click()
+            ft=Path(tmp)/'form.pdf';form.value.save_as(ft);assert b'/AcroForm' in ft.read_bytes()
             with page.expect_download() as d: page.locator('#preview').get_by_role('button',name='DOCX',exact=True).click()
             target=Path(tmp)/'cv.docx';d.value.save_as(target)
             with zipfile.ZipFile(target) as z:
