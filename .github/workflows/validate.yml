@@ -12,3 +12,5 @@ jobs:
       - run: node tools/test-studio.mjs
       - run: node tools/test-editor.mjs
       - run: node tools/test-pdf.mjs
+      - run: node tools/test-projects.mjs
+      - run: node tools/test-forms.mjs
