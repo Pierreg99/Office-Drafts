@@ -7,13 +7,14 @@ function makeEditor(base){
  "monthly-budget":{title:"Budget mensuel",fields:["Logement","Transport","Alimentation","Autres"],headers:["Catégorie","Budget","Réel","Écart"]},
  "project-kickoff":{title:"Lancement du projet",fields:["Objectif visé","Périmètre","Jalons","Prochaines étapes","Équipe","Calendrier"]}
  };
- const languages=id=>fr[id]?["de","en","fr"]:["de","en"];
+ const packs={fr,es:{"project-brief":{"title":"Ficha de proyecto","fields":["Objetivo","Alcance","Hitos","Responsabilidades","Riesgos","Próximos pasos"]},"monthly-budget":{"title":"Presupuesto mensual","fields":["Vivienda","Transporte","Alimentación","Otros"],"headers":["Categoría","Presupuesto","Real","Diferencia"]},"project-kickoff":{"title":"Inicio del proyecto","fields":["Objetivo","Alcance","Hitos","Próximos pasos","Equipo","Calendario"]}},it:{"project-brief":{"title":"Scheda progetto","fields":["Obiettivo","Ambito","Traguardi","Responsabilità","Rischi","Prossimi passi"]},"monthly-budget":{"title":"Bilancio mensile","fields":["Abitazione","Trasporti","Alimentazione","Altro"],"headers":["Categoria","Budget","Effettivo","Scostamento"]},"project-kickoff":{"title":"Avvio del progetto","fields":["Obiettivo","Ambito","Traguardi","Prossimi passi","Squadra","Calendario"]}}};
+ const languages=id=>["de","en",...Object.keys(packs).filter(l=>packs[l][id])];
  const itemById=id=>{const x=catalog.find(v=>v.id===id);if(!x)throw Error("unknown family");return x};
  const layouts=Object.fromEntries(catalog.map((x,i)=>[x.id,{id:x.id,kind:x.kind,alignment:i%3===0?"center":"left",margin:i<100?900+12*i:1050+9*(i-100),heading:34+2*(i%7),spacing:120+10*(i%9),column:28+(i%11),numeric:19+Math.floor((i%100)/11)+(i>=100?0.25:0),slideX:i<100?500000+6000*i:450000+4500*(i-100),slideY:650000+8000*(i%13),slideGap:1550000+10000*(i%17)}]));
  const escape=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
  function model(id,lang="de",theme="ocean"){
   const item=itemById(id);if(!languages(id).includes(lang)||!Object.hasOwn(colors,theme))throw Error("unsupported language or design");
-  const t=lang==="fr"?fr[id]:{title:item.title[lang],fields:item.fields.map(v=>v[lang]),headers:item.headers?.map(v=>v[lang])};
+  const t=packs[lang]?packs[lang][id]:{title:item.title[lang],fields:item.fields.map(v=>v[lang]),headers:item.headers?.map(v=>v[lang])};
   return {...t,id,kind:item.kind,op:item.op,lang,theme,layout:layouts[id],colors:colors[theme],values:item.fields.map(()=>""),rows:item.kind==="spreadsheets"?item.fields.map(()=>[0,0]):[]};
  }
  function calculate(id,rows){
@@ -23,7 +24,7 @@ function makeEditor(base){
   return {data,totals};
  }
  function renderFile(id,ext,lang="de",theme="ocean",edit={}){
-  const m=model(id,lang,theme), item=itemById(id), oldLang=lang==="fr"?"en":lang;
+  const m=model(id,lang,theme), item=itemById(id), oldLang=packs[lang]?"en":lang;
   if(!formats[item.kind].includes(ext))throw Error("format");
   const title=edit.title===undefined?m.title:edit.title;
   const fields=edit.fields===undefined?m.fields:edit.fields,values=edit.values===undefined?m.values:edit.values;
@@ -35,7 +36,7 @@ function makeEditor(base){
   // Replace only complete text nodes; never touch relationship URLs or formula syntax.
   const substitutions=new Map([[escape(item.title[oldLang]),escape(title)]]);
   item.fields.forEach((v,i)=>{substitutions.set(escape(v[oldLang]),escape(fields[i]));substitutions.set(escape("["+v[oldLang]+"]"),escape(values[i]||"["+fields[i]+"]"))});
-  if(item.headers&&lang==="fr")item.headers.forEach((v,i)=>substitutions.set(escape(v.en),escape(m.headers[i])));
+  if(item.headers&&packs[lang])item.headers.forEach((v,i)=>substitutions.set(escape(v.en),escape(m.headers[i])));
   if(lang==="fr")for(const [a,b] of [["Total","Total"],["Name: [Name]     Date: [YYYY-MM-DD]","Nom : [Nom]     Date : [AAAA-MM-JJ]"],["Name: [Name]   Date: [YYYY-MM-DD]","Nom : [Nom]   Date : [AAAA-MM-JJ]"]])substitutions.set(escape(a),escape(b));
   if(item.kind==="presentations")for(const i of [0,2])substitutions.set(escape(item.fields[i][oldLang]+" · "+item.fields[i+1][oldLang]),escape(fields[i]+" · "+fields[i+1]));
   for(const [name,bytes] of Object.entries(parts)){
@@ -44,7 +45,7 @@ function makeEditor(base){
    if(name==="word/document.xml"||name==="content.xml"||name==="xl/worksheets/sheet1.xml"||/^ppt\/slides\/slide\d+\.xml$/.test(name)){
     s=s.replace(/>([^<>]+)</g,(all,t)=>substitutions.has(t)?">"+substitutions.get(t)+"<":all);
     if(item.kind==="documents"){
-     let ix=0;s=s.replace(/>\[(?:Hier eintragen|Enter here)\]</g,()=>">"+escape(values[ix++]||(lang==="fr"?"[À compléter]":lang==="de"?"[Hier eintragen]":"[Enter here]"))+"<");
+     let ix=0;s=s.replace(/>\[(?:Hier eintragen|Enter here)\]</g,()=>">"+escape(values[ix++]||(({fr:"[À compléter]",es:"[Completar]",it:"[Compilare]",de:"[Hier eintragen]"}[lang]||"[Enter here]")))+"<");
     }
    }
    if(name==="word/document.xml"){
